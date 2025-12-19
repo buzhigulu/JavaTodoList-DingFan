@@ -4,6 +4,7 @@ package com.dingfan.todo;
  * 简易待办事项管理器
  * @author 丁凡
  * @version 1.0
+ 修改版
  */
 public class Main {
     public static void main(String[] args) {
